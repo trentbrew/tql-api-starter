@@ -1,0 +1,19 @@
+{
+  "name": "codehq-schema",
+  "version": "1.0.0",
+  "description": "JSON-LD schema server for Code HQ vocabulary",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun run index.ts",
+    "start": "bun run index.ts",
+    "build": "bun build index.ts --outdir ./dist --target bun"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}

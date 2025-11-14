@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/context.jsonld",
+      "destination": "/api/context.jsonld"
+    }
+  ]
+}

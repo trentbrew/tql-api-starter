@@ -1,0 +1,53 @@
+{
+  "@context": {
+    "@vocab": "https://codehq.turtle.tech/",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "schema": "http://schema.org/",
+    
+    "Task": {
+      "@id": "https://codehq.turtle.tech/Task",
+      "@type": "@id"
+    },
+    "Note": {
+      "@id": "https://codehq.turtle.tech/Note",
+      "@type": "@id"
+    },
+    
+    "title": {
+      "@id": "schema:name",
+      "@type": "xsd:string"
+    },
+    "status": {
+      "@id": "https://codehq.turtle.tech/status",
+      "@type": "xsd:string"
+    },
+    "priority": {
+      "@id": "https://codehq.turtle.tech/priority",
+      "@type": "xsd:string"
+    },
+    "estimatedHours": {
+      "@id": "https://codehq.turtle.tech/estimatedHours",
+      "@type": "xsd:decimal"
+    },
+    "actualHours": {
+      "@id": "https://codehq.turtle.tech/actualHours",
+      "@type": "xsd:decimal"
+    },
+    "timeSessions": {
+      "@id": "https://codehq.turtle.tech/timeSessions",
+      "@container": "@list"
+    },
+    "tags": {
+      "@id": "https://codehq.turtle.tech/tags",
+      "@container": "@set"
+    },
+    "createdAt": {
+      "@id": "schema:dateCreated",
+      "@type": "xsd:dateTime"
+    },
+    "updatedAt": {
+      "@id": "schema:dateModified",
+      "@type": "xsd:dateTime"
+    }
+  }
+}

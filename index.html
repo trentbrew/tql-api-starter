@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Code HQ Vocabulary</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; }
+    pre { background: #f5f5f5; padding: 15px; border-radius: 5px; overflow-x: auto; }
+    .endpoint { background: #e8f5e9; padding: 10px; border-radius: 5px; margin: 10px 0; }
+  </style>
+</head>
+<body>
+  <h1>Code HQ Vocabulary</h1>
+  <p>JSON-LD context for Code HQ task management system.</p>
+  
+  <div class="endpoint">
+    <h3>JSON-LD Context</h3>
+    <p><strong>Endpoint:</strong> <code>/api/context.jsonld</code></p>
+    <p><strong>Accept header:</strong> <code>application/ld+json</code> or <code>application/json</code></p>
+  </div>
+  
+  <h2>Usage Example</h2>
+  <pre>{
+  "@context": "https://codehq.turtle.tech/context.jsonld",
+  "@graph": [
+    {
+      "@id": "task:123",
+      "@type": "Task",
+      "title": "Example Task",
+      "status": "in-progress",
+      "priority": "medium"
+    }
+  ]
+}</pre>
+  
+  <h2>Entities</h2>
+  <ul>
+    <li><strong>Task:</strong> Represents a task with time tracking</li>
+    <li><strong>Note:</strong> Represents a note or documentation</li>
+  </ul>
+  
+  <h2>Properties</h2>
+  <ul>
+    <li><strong>title:</strong> Task/note title (string)</li>
+    <li><strong>status:</strong> Task status (string: todo, in-progress, done, blocked)</li>
+    <li><strong>priority:</strong> Task priority (string: low, medium, high)</li>
+    <li><strong>estimatedHours:</strong> Estimated time (decimal)</li>
+    <li><strong>actualHours:</strong> Actual time spent (decimal)</li>
+    <li><strong>timeSessions:</strong> List of time tracking sessions</li>
+    <li><strong>tags:</strong> Set of tags</li>
+    <li><strong>createdAt:</strong> Creation timestamp (ISO 8601)</li>
+    <li><strong>updatedAt:</strong> Last modification timestamp (ISO 8601)</li>
+  </ul>
+</body>
+</html>
